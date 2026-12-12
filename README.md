@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0A1128,75:142B55,100:1E90FF&height=280&section=header&text=PREM%20KUMAR%20R&fontSize=85&fontColor=FFFFFF&fontAlignY=42&desc=AI%20ENGINEERING%20%20%7C%20%20MACHINE%20LEARNING%20%20%7C%20%20DATA%20ANALYTICS&descSize=15&descColor=9DBFFF&descAlignY=65" width="100%" alt="Prem Kumar R"/>
@@ -15,10 +16,6 @@
 <a href="https://github.com/premkumar0607?tab=repositories">
 <img src="https://img.shields.io/badge/PROJECTS-EXPLORE-0A1128?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-&nbsp;
-<a href="mailto:prem672003@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-0A1128?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 
 <br/><br/>
 
@@ -26,90 +23,119 @@
 
 ---
 
----
-
 ## 👨‍💻 About Me
 
-I'm **Prem Kumar R**, an aspiring AI Engineer passionate about Artificial Intelligence, Machine Learning, and Data Analytics.
+I'm **Prem Kumar R**, an aspiring AI Engineer passionate about Artificial Intelligence, Machine Learning, Generative AI, and Data Analytics.
 
-I enjoy transforming raw data into meaningful insights, developing intelligent applications, and exploring technologies that solve real-world problems.
+I enjoy transforming raw data into meaningful insights, developing intelligent applications, building AI-powered workflows, and exploring technologies that solve real-world problems.
 
-My interests include:
+My technical interests include:
 
 - 🤖 Artificial Intelligence and Machine Learning.
-- 🧠 Developing intelligent applications and ML models.
+- 🧠 Generative AI, Large Language Models, and RAG applications.
+- 🔗 AI Agents, Multi-Agent Systems, and Agentic Workflows.
 - 📊 Data Analytics, visualization, and automation.
 - 💻 Python programming and software development.
-- 🚀 Computer Vision, AI Agents, and emerging technologies.
+- 🚀 Computer Vision, Deep Learning, and NLP.
 
 <br/>
 
-> **"Learn deeply. Build consistently. Improve continuously."**
+> **"Learn deeply. Build intelligently. Innovate continuously."**
 
 <br/>
 
 ---
 
-## ⚡ Technical Skills
+## ⚡ Technical Skills & Technology Stack
 
-### 💻 Programming Languages
+### 💻 01. Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,mysql&theme=dark"/>
-</p>
+<div align="left">
 
-<br/>
+<img src="https://skillicons.dev/icons?i=python,java,mysql&theme=dark" alt="Python Java MySQL"/>
 
-### 🤖 Artificial Intelligence & Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-Models%20%26%20AI-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-</p>
+</div>
 
 <br/>
 
-### 📊 Data Analytics & Processing
+### 🐍 02. Libraries & Frameworks
 
-<p>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20Query-276DC3?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/VBA-217346?style=for-the-badge&logo=visualbasic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white"/>
-</p>
+<div align="left">
 
-<br/>
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,opencv,flask,streamlit&theme=dark" alt="NumPy Pandas Scikit-learn OpenCV Flask Streamlit"/>
 
-### 🐍 Python Libraries & Frameworks
+<br/><br/>
 
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-</p>
+<img src="https://img.shields.io/badge/Matplotlib-Data%20Visualization-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-Statistical%20Visualization-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/MediaPipe-Computer%20Vision-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLTK-Natural%20Language%20Processing-154F3C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/spaCy-NLP-09A3D5?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gensim-Topic%20Modeling-6C3483?style=for-the-badge&logo=python&logoColor=white"/>
+
+</div>
 
 <br/>
 
-### 👁️ Computer Vision
+### 🧠 03. Machine Learning & Deep Learning
 
-<p>
-  <img src="https://skillicons.dev/icons?i=opencv&theme=dark"/>
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DeepFace-2563EB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" alt="Scikit-learn TensorFlow PyTorch"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ANN-Artificial%20Neural%20Networks-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CNN-Convolutional%20Neural%20Networks-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RNN-Recurrent%20Neural%20Networks-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LSTM-Long%20Short--Term%20Memory-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Transformers-Deep%20Learning-2563EB?style=for-the-badge"/>
+
+</div>
 
 <br/>
 
-### 🛠️ Development Tools
+### 🤖 04. Generative AI & Large Language Models
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,anaconda&theme=dark"/>
-</p>
+<div align="left">
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1E90FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CrewAI-5A3FFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangSmith-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-0A1128?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+
+</div>
+
+<br/>
+
+### 🔗 05. AI Automation & Agentic Systems
+
+<div align="left">
+
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%20Agents-Intelligent%20Agents-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Multi--Agent%20Systems-Agent%20Collaboration-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agentic%20Workflows-AI%20Automation-0A1128?style=for-the-badge"/>
+
+</div>
+
+<br/>
+
+### 🛠️ 06. Developer Tools & Platforms
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github,linux,anaconda&theme=dark" alt="VS Code Git GitHub Linux Anaconda"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
+<img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+
+</div>
 
 <br/>
 
@@ -136,13 +162,11 @@ A content-based movie recommendation application that suggests similar movies ba
 
 <br/>
 
-<p>
-  <a href="https://github.com/premkumar0607?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20Project-1E90FF?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+<a href="https://github.com/premkumar0607?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-1E90FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<br/>
+<br/><br/>
 
 ---
 
@@ -156,18 +180,16 @@ A personal portfolio website showcasing my technical skills, projects, and devel
 
 <br/>
 
-<p>
-  <a href="https://premkumar0607.github.io/prem-portfolio/">
-    <img src="https://img.shields.io/badge/Visit%20Portfolio-1E90FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-</p>
+<a href="https://premkumar0607.github.io/prem-portfolio/">
+<img src="https://img.shields.io/badge/VISIT%20PORTFOLIO-1E90FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
-<br/>
+<br/><br/>
 
 <div align="center">
 
 <a href="https://github.com/premkumar0607?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-0A1128?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-0A1128?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -182,9 +204,9 @@ A personal portfolio website showcasing my technical skills, projects, and devel
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=premkumar0607&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=premkumar0607&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9" alt="GitHub Statistics"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=premkumar0607&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=premkumar0607&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" alt="Most Used Languages"/>
 
 </div>
 
@@ -201,9 +223,10 @@ A personal portfolio website showcasing my technical skills, projects, and devel
 | 🔭 Focus Areas | 🌱 Exploring |
 |:---:|:---:|
 | Machine Learning | Generative AI |
-| Data Analytics | AI Agents |
-| Intelligent Applications | Data Engineering |
-| Python Automation | Deep Learning |
+| Large Language Models | RAG Applications |
+| AI Agents | Multi-Agent Systems |
+| Data Analytics | Data Engineering |
+| Intelligent Applications | Agentic Workflows |
 
 </div>
 
@@ -217,10 +240,7 @@ A personal portfolio website showcasing my technical skills, projects, and devel
 
 <div align="center">
 
-<h3>
-  "Great things are built one line of code,<br/>
-  one idea, and one improvement at a time."
-</h3>
+### "Great things are built one line of code, one idea, and one improvement at a time."
 
 <br/>
 
@@ -239,15 +259,11 @@ A personal portfolio website showcasing my technical skills, projects, and devel
 <div align="center">
 
 <a href="https://github.com/premkumar0607">
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 &nbsp;
 <a href="https://premkumar0607.github.io/prem-portfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-1E90FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:prem672003@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-1E90FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -256,6 +272,6 @@ A personal portfolio website showcasing my technical skills, projects, and devel
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,50:0A1128,100:000000&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,50:0A1128,100:000000&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
