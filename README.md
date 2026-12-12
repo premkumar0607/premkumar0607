@@ -1,34 +1,30 @@
 <div align="center">
 
-<br/>
-
-<h1>PREM KUMAR R</h1>
-
-<h3>AI ENGINEERING | MACHINE LEARNING | DATA ANALYTICS</h3>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0A1128,75:142B55,100:1E90FF&height=280&section=header&text=PREM%20KUMAR%20R&fontSize=85&fontColor=FFFFFF&fontAlignY=42&desc=AI%20ENGINEERING%20%20%7C%20%20MACHINE%20LEARNING%20%20%7C%20%20DATA%20ANALYTICS&descSize=15&descColor=9DBFFF&descAlignY=65" width="100%" alt="Prem Kumar R"/>
 
 <br/>
 
-<p>
-  <a href="https://premkumar0607.github.io/prem-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-1E90FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/premkumar0607?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-Explore-0A1128?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="mailto:prem672003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-0A1128?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+### Building Intelligent Solutions Through Code & Data.
 
 <br/>
 
-**Building Intelligent Solutions Through Code & Data.**
+<a href="https://premkumar0607.github.io/prem-portfolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-VISIT-1E90FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+&nbsp;
+<a href="https://github.com/premkumar0607?tab=repositories">
+<img src="https://img.shields.io/badge/PROJECTS-EXPLORE-0A1128?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+&nbsp;
+<a href="mailto:prem672003@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-0A1128?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-<br/>
+<br/><br/>
 
 </div>
+
+---
 
 ---
 
