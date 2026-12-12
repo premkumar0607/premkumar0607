@@ -48,98 +48,66 @@ My technical interests include:
 
 ## ⚡ Technical Skills & Technology Stack
 
-### 💻 01. Programming Languages
+### 💻 01. Programming Languages & Web Technologies
 
 <div align="left">
-
-<img src="https://skillicons.dev/icons?i=python,java,mysql&theme=dark" alt="Python Java MySQL"/>
-
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,html,css&theme=dark" alt="Python, Java, MySQL, HTML, CSS"/>
 </div>
 
-<br/>
-
-### 🐍 02. Libraries & Frameworks
+### 🧩 02. Libraries & Frameworks
 
 <div align="left">
-
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,opencv,flask,streamlit&theme=dark" alt="NumPy Pandas Scikit-learn OpenCV Flask Streamlit"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Matplotlib-Data%20Visualization-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-Statistical%20Visualization-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/MediaPipe-Computer%20Vision-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/NLTK-Natural%20Language%20Processing-154F3C?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/spaCy-NLP-09A3D5?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gensim-Topic%20Modeling-6C3483?style=for-the-badge&logo=python&logoColor=white"/>
-
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,opencv,flask,streamlit&theme=dark" alt="Libraries and Frameworks"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NLTK-154F3C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Gensim-6C3483?style=for-the-badge"/>
 </div>
-
-<br/>
 
 ### 🧠 03. Machine Learning & Deep Learning
 
 <div align="left">
-
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" alt="Scikit-learn TensorFlow PyTorch"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/ANN-Artificial%20Neural%20Networks-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CNN-Convolutional%20Neural%20Networks-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RNN-Recurrent%20Neural%20Networks-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LSTM-Long%20Short--Term%20Memory-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Transformers-Deep%20Learning-2563EB?style=for-the-badge"/>
-
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/ANN-Neural%20Networks-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/CNN-Deep%20Learning-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RNN-Recurrent%20Networks-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LSTM-Sequence%20Models-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Transformers-Deep%20Learning-2563EB?style=for-the-badge"/>
 </div>
 
-<br/>
-
-### 🤖 04. Generative AI & Large Language Models
+### 🤖 04. Generative AI & LLMs
 
 <div align="left">
-
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1E90FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CrewAI-5A3FFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LangSmith-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-0A1128?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
-
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-1E90FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/CrewAI-5A3FFF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LangSmith-111827?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
 </div>
-
-<br/>
 
 ### 🔗 05. AI Automation & Agentic Systems
 
 <div align="left">
-
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI%20Agents-Intelligent%20Agents-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Multi--Agent%20Systems-Agent%20Collaboration-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agentic%20Workflows-AI%20Automation-0A1128?style=for-the-badge"/>
-
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI%20Agents-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Multi--Agent%20Systems-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Agentic%20Workflows-0A1128?style=for-the-badge"/>
 </div>
-
-<br/>
 
 ### 🛠️ 06. Developer Tools & Platforms
 
 <div align="left">
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github,linux,anaconda&theme=dark" alt="VS Code Git GitHub Linux Anaconda"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
-<img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,anaconda&theme=dark"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </div>
-
-<br/>
-
----
 
 ## 🚀 Featured Projects
 
