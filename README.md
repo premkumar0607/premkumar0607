@@ -131,7 +131,7 @@ A content-based movie recommendation application that suggests similar movies ba
 
 <br/>
 
-<a href="https://github.com/premkumar0607?tab=repositories">
+<a href="https://github.com/premkumar0607/MOVIE-RECOMMENDATION-ENGINE">
 <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-1E90FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
