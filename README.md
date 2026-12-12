@@ -56,7 +56,8 @@ My technical interests include:
 ### 🧩 02. Libraries & Frameworks
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,opencv,flask,streamlit&theme=dark" alt="Libraries and Frameworks"/>
+  <img src="https://skillicons.dev/icons?i=sklearn,opencv,flask,streamlit&theme=dark" alt="Libraries and Frameworks"/>
+  <br/><br/>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
@@ -106,6 +107,8 @@ My technical interests include:
   <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </div>
+
+---
 
 ## 🚀 Featured Projects
 
