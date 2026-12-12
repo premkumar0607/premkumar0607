@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0A1128,75:142B55,100:1E90FF&height=280&section=header&text=PREM%20KUMAR%20R&fontSize=85&fontColor=FFFFFF&fontAlignY=42&desc=AI%20ENGINEERING%20%20%7C%20%20MACHINE%20LEARNING%20%20%7C%20%20DATA%20ANALYTICS&descSize=15&descColor=9DBFFF&descAlignY=65" width="100%" alt="Prem Kumar R"/>
@@ -58,7 +57,6 @@ My technical interests include:
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,opencv,flask,streamlit&theme=dark" alt="Libraries and Frameworks"/>
-  <br/><br/>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
