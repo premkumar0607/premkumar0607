@@ -173,8 +173,6 @@ A personal portfolio website showcasing my technical skills, projects, and devel
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=premkumar0607&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9" alt="GitHub Statistics"/>
-
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=premkumar0607&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" alt="Most Used Languages"/>
 
 </div>
