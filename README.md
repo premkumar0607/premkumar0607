@@ -1,6 +1,6 @@
 # Hey there! 👋 I'm Prem Kumar R
 
-### Aspiring AI Engineer | Machine Learning | Data Analytics | Quality Analyst
+### Aspiring AI Engineer | Machine Learning | Data Analytics 
 
 I enjoy transforming data into meaningful insights, building machine learning applications, exploring AI technologies, and automating repetitive workflows.
 
